@@ -1,0 +1,46 @@
+name: math_keyboard
+description: >-2
+  Math expression editing using an on-screen software keyboard or physical keyboard input in a
+  typeset input field in Flutter.
+version: 0.3.3
+homepage: https://github.com/simpleclub/math_keyboard/tree/main/math_keyboard
+publish_to: none
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+  flutter: '>=3.41.2'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_math_fork:
+    git: https://github.com/sumitsharansatsangi/flutter_math_fork.git
+  holding_gesture: ^1.2.0
+  intl: ^0.20.2
+  math_expressions: ^3.1.0
+  petitparser: ^7.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  lints: ^6.1.0
+
+flutter:
+  fonts:
+  - family: CustomKeyIcons
+    fonts:
+    - asset: fonts/CustomKeyIcons.ttf
+
+screenshots:
+  - description: 'Example of math keyboard on mobile and desktop.'
+    path: example/screenshots/mobile_and_desktop.png
+  - description: 'Example video showing how to interact with math keyboard.'
+    path: example/screenshots/math_keyboard.gif
+  - description: 'Example of math keyboard on mobile.'
+    path: example/screenshots/mobile.png
+  - description: 'Example of math keyboard on desktop.'
+    path: example/screenshots/desktop.png
+  - description: 'Example of math keyboard functions.'
+    path: example/screenshots/functions.png
